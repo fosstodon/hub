@@ -27,14 +27,16 @@ We will then post details of any donations made to this page.
 
 ## Current running costs
 
-|             Details            | Amount (USD) |
-|:------------------------------:|:------------:|
-| Fosstodon hosting: | $2,050      |
-| DNS hosting: | $20.00       |
-| Mattermost server: | $15.00       |
-| Translation server: | $8.00       |
-| Bitwarden: | $5.00       |
-| **Current monthly operating costs:** | **$2,098**      |
+|                Details               | Per Month (EUR) | Per Year (EUR) | Per Year (USD) |
+|:------------------------------------:|:---------------:|:--------------:|:--------------:|
+| Fosstodon hosting (masto.host):      | 922.50          | 11,070         | 12,398         |
+| Translation Service (DeepL):         | 50.00           | 600            | 672            |
+| Mattermost Server:                   | 18.15           | 218            | 244            |
+| Bank Account:                        | 7.99            | 96             | 107            |
+| Email (Zoho Workspace):              | 5.73            | 69             | 77             |
+| DNS (ClouDNS):                       | 5.08            | 61             | 68             |
+| Password Manager (Bitwarden):        | 4.46            | 54             | 60             |
+| **Current Total Opperating Costs:**  | **1,014**       | **12,167**     | **13,627**     |
 
 ### Donations we have made
 
