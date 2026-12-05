@@ -10,6 +10,7 @@
   --dark-red: #951818;
   --border: #9baec8;
   --accent: #858AFA;
+  --accent-hover: #6364f6;
   --code: #F06292;
   --preformatted: #9baec8;
   --marked: #79b9e7;
@@ -20,7 +21,7 @@
   :root {
     --text: #282d37;
     --text-light: #1F232B;
-    --bg: #d9e1e8;
+    --bg: #ffffff;
     --accent-bg: #c6d2e1;
   }
 
@@ -85,7 +86,7 @@ p {
   border-radius: 5px;
   background: var(--accent);
   font-size: 1rem;
-  color: var(--bg) !important;
+  color: #ffffff !important;
   text-decoration: none;
   padding: 1rem 1.1rem !important;
   margin: .5rem 0;
