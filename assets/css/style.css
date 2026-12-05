@@ -333,3 +333,119 @@ header h1 {
     margin: 0;
   }
 }
+
+/****** Dark theme ******/
+
+/* Kept at the end of the file so it overrides the rules above.
+   Only applies in dark mode; light mode is untouched. */
+@media (prefers-color-scheme: dark) {
+  /* A soft dark page, with cards that sit a step lighter than the page */
+  :root {
+    --bg: #252933;
+    --accent-bg: #2f3441;
+    --border: #424859;
+    --text: #cfd8e1;
+    --text-light: #9baec8;
+    --accent: #8c8dff;
+    --accent-hover: #a5a6ff;
+  }
+
+  /* Header: no grey line under the purple, a soft glow instead */
+  body > header {
+    border-bottom: none;
+    box-shadow: 0 0.5rem 2rem rgba(85, 67, 208, 0.35);
+  }
+
+  /* Nav: softer outlines; the current page is a white pill with purple
+     text, the same as in light mode */
+  header nav a,
+  header nav a:visited {
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.45) !important;
+  }
+
+  header nav a:hover,
+  header nav a.current {
+    background: #ffffff;
+    color: #5543d0 !important;
+    border-color: #ffffff !important;
+  }
+
+  /* Headings in soft white so they stand out from body text */
+  h1, h2, h3, h4 {
+    color: #e6ecf2;
+  }
+
+  /* Cards: raised surface, quiet border, rounded corners, purple on hover */
+  .landing-banner,
+  .team-banner {
+    background: var(--accent-bg);
+    border-color: var(--border);
+    border-radius: 10px;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .landing-banner:hover,
+  .team-banner:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+
+  .landing-icon {
+    color: var(--text-light);
+  }
+
+  .notice {
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+  }
+
+  /* Tables: only horizontal lines, rounded frame, subtle zebra rows */
+  table {
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  td, th {
+    border: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+
+  th {
+    background: var(--accent-bg);
+    color: #e6ecf2;
+  }
+
+  table tr:nth-child(even) {
+    background: #2a2e39;
+  }
+
+  /* Buttons: the deeper Fosstodon purple, so white text reads well */
+  .button {
+    background: #6364f6;
+  }
+
+  .button:hover {
+    background: #5543d0;
+  }
+
+  /* Fundraiser widget: round it off so the white card sits softer */
+  .fundraiser-widget {
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  /* Footer: a thin divider and quieter text */
+  footer {
+    border-top: 1px solid var(--border);
+    color: var(--text-light);
+  }
+}
