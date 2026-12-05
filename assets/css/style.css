@@ -217,6 +217,16 @@ header h1 {
   margin-block-start: 100px !important;
 }
 
+/* Christmas: logo with a Santa hat on the F.
+   The hat adds space above the lettering, so the box is taller and the
+   top margin smaller to keep the letters the same size and position.
+   To go back to the normal logo, delete this block. */
+header h1 {
+  background-image: url("/assets/images/fosstodon-hub-header-christmas.svg");
+  height: 109px;
+  margin-block-start: 61px !important;
+}
+
 .landing-left {
   margin-top: 3rem;
 }
