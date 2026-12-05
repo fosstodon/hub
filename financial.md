@@ -32,11 +32,13 @@ We will then post details of any donations made to this page.
 | Fosstodon hosting (masto.host):      | 922.50          | 11,070         | 12,398         |
 | Translation Service (DeepL):         | 50.00           | 600            | 672            |
 | Mattermost Server:                   | 18.15           | 218            | 244            |
+| Promotional Materials:               | 16.67           | 200            | 224            |
+| Codeberg Membership:                 | 8.33            | 100            | 112            |
 | Bank Account:                        | 7.99            | 96             | 107            |
 | Email (Zoho Workspace):              | 5.73            | 69             | 77             |
 | DNS (ClouDNS):                       | 5.08            | 61             | 68             |
 | Password Manager (Bitwarden):        | 4.46            | 54             | 60             |
-| **Current Total Opperating Costs:**  | **1,014**       | **12,167**     | **13,627**     |
+| **Current Total Operating Costs:**   | **1,039**       | **12,468**     | **13,962**     |
 
 ### Donations we have made
 
