@@ -221,6 +221,43 @@ header h1 {
   margin-top: 3rem;
 }
 
+/* Fundraiser: widget on the left, blurb on the right, above the landing
+   cards and About Us. Stacks on narrow screens. */
+.fundraiser {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin: 2rem 0.25rem 2rem;
+}
+
+.fundraiser-widget {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Small text, so the blurb is no taller than the widget */
+.fundraiser-text {
+  flex: 1 1 0;
+  font-size: 0.9rem;
+}
+
+/* Same size as the About Us title; only the top margin is removed so it
+   lines up with the widget */
+.fundraiser-text h2 {
+  margin: 0 0 0.5rem;
+}
+
+.fundraiser-text p {
+  margin: 0.5rem 0;
+}
+
+@media only screen and (max-width: 700px) {
+  .fundraiser {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
 @media only screen and (min-width: 700px)  {
   .landing-left {
     max-width: 70%;
