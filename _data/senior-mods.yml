@@ -1,9 +1,3 @@
-- name: Ru
-  role: Senior Moderator
-  avatar: /assets/images/avatars/ru.webp
-  link: https://fosstodon.org/@ru
-  description: Ru is a contract web developer from south Asia. She takes pride in supporting Arsenal, and wishes to travel the world one day, meeting all the friends she has made on the fediverse along the way. Her FOSS journey has been ambivalent — switching from FOSS all the things to FOSS when it's comfortable. You can also find more about her on <a href="https://rusingh.com">her personal website</a>.
-
 - name: Joel
   role: Senior Moderator
   avatar: /assets/images/avatars/joel.webp
