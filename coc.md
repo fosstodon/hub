@@ -70,7 +70,7 @@ Using your best judgment with CWs is encouraged; however the moderation team may
 
 #### AI disclosures and consent
 
-Fosstodon allows the use of AI-generated content. Stand-alone creative works (such as images, videos, or literary works) that have been made with the use of Generative AI should be accompanied by a disclosure to that effect. Our intention is to encourage an environment where this content is unambiguous.
+Fosstodon allows the use of AI-generated content. Stand-alone creative works (such as images, videos, or literary works) that have been made with the use of Generative AI must be accompanied by a disclosure to that effect. Our expectation is to create an environment where this content is unambiguous.
 
 Training models on content published on Fosstodon must involve the consent of the parties who publish that content.
 
